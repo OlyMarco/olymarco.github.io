@@ -13,7 +13,7 @@ I'm a developer passionate about creating innovative solutions and exploring new
 ## 💻 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=OlyMarco&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.zohan.tech/api?username=OlyMarco&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
 </div>
 
 
